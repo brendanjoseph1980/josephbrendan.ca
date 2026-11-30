@@ -43,6 +43,11 @@ main section{padding:3.5rem 1.25rem}
 .fact{border-left:3px solid var(--gold);padding:.2rem 0 .2rem .9rem}
 .fact b{display:block;font-family:Georgia,serif;font-size:1.35rem;color:var(--navy)}
 .fact span{color:var(--muted);font-size:.92rem}
+.chef{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:2rem;align-items:center;margin:0 0 2rem}
+.chef figure{margin:0}
+.chef img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 14px 32px rgba(31,51,84,.18)}
+.chef figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+@media(max-width:600px){.chef{grid-template-columns:minmax(0,1fr)}.chef figure{max-width:260px}}
 ol.pri{padding-left:1.2rem}ol.pri li{margin-bottom:.8rem}
 .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;padding:1rem 1.2rem;color:var(--muted);font-size:.95rem}
 .episodes{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
