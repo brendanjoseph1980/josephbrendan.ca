@@ -78,3 +78,8 @@ details summary{cursor:pointer;font-weight:600;color:var(--navy)}
 details p{margin:.6rem 0 0}
 .src{color:var(--muted);font-size:.85rem;margin-top:1.5rem}
 @media(max-width:600px){table.data td:nth-child(3),table.data th:nth-child(3){display:none}}
+
+.social{list-style:none;margin:0;padding:0;display:flex;gap:.6rem}
+.social a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1.5px solid #3a4660;color:#e9edf5;transition:border-color .15s,color .15s,background .15s}
+.social a:hover,.social a:focus-visible{border-color:var(--gold);color:var(--gold);background:rgba(184,134,47,.08)}
+.social svg{width:20px;height:20px}
