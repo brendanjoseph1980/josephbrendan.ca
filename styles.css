@@ -96,3 +96,12 @@ details p{margin:.6rem 0 0}
 }
 @media(max-width:400px){.social.small a{width:28px;height:28px}.social.small svg{width:14px;height:14px}.brand{font-size:1.1rem}}
 
+
+.hero .role{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-size:clamp(1.4rem,2.8vw,1.8rem);line-height:1.3;color:var(--gold-light);font-weight:600;margin-top:0}
+.hero .hero-email{font-size:1rem;margin:1rem 0 0}
+.hero .hero-email a{color:#fff;overflow-wrap:anywhere}
+.intro{max-width:760px;margin-bottom:1.75rem;color:var(--muted)}
+.meeting h3{font-size:1.3rem}
+.meeting{margin-bottom:1rem}
+.card a:not(.btn){overflow-wrap:anywhere}
+.facts + .btns{margin-top:2rem}
